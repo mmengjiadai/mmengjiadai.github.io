@@ -1,0 +1,54 @@
+# jemdoc: nofooter
+# jemdoc: addcss{css/jemdoc.css}
+# jemdoc: addcss{css/myMiddle.css}
+# jemdoc: title{Mengjia Dai - The Chinese University of Hong Kong}
+
+~~~
+{}{img_left}{img/cuhkphoto.jpg}{}{126}{}{}
+= Mengjia Dai
+
+*Ph.D. student*  
+
+[http://www.cse.cuhk.edu.hk Department of Computer Science and Engineering] \n
+[http://www.cuhk.edu.hk/english/index.html The Chinese University of Hong Kong] \n
+*Office*:Rm 904, Ho Sin Hang Engineering Building \n
+*Email*:mmengjiadai\[at\]gmail.com \n
+~~~
+
+#{{<a href="https://www.linkedin.com/in/yuzhe-ma-275a7bb5" target="<u>blank"><img src="img/linkedin-logo.png" height=30></a>
+#<a href="https://scholar.google.com/citations?user=iANUv3MAAAAJ&hl=en&oi=sra" target="<u>blank"><img src="img/scholar.png" height=30></a>  }}
+
+
+== Biography
+
+I'm a Ph.D. student at the [http://www.cse.cuhk.edu.hk Department of Computer Science and Engineering],  
+[http://www.cuhk.edu.hk/english/index.html The Chinese University of Hong Kong (CUHK)], 
+under the supervision of [http://www.cse.cuhk.edu.hk/~byu/ Prof. Bei Yu] since Fall 2024.
+Prior to that, I received my Bachelor of Science degree from [https://physics.ustc.edu.cn/main.htm the School of Physical Sciences], [https://www.ustc.edu.cn University of Science and Technology of China (USTC)] in 2020.
+
+== Research Interest
+- Electronic Design Automation
+- Computer Architecture
+- Machine Learning
+
+#[http://yuzhe630.github.io/cv/cv_Yuzhe.pdf *My Resume/CV*]
+
+
+== Publications
+- \[J1\] Zhengyu Han$^*$, *Mengjia Dai*$^*$, Zhichen Zeng$^*$, Chunhui Ye, Rucheng Dai, Zhongping Wang, Xiaoyu Sun and Zengming Zhang,
+  "[https://iopscience.iop.org/article/10.1088/1361-6463/ad291a Highly stable and fast response photodetector based on double perovskite Cs2AgBiCl6 crystals]",
+  Journal of Physics D: Applied Physics, vol. 57, No. 21, 2024.
+
+- \[C1\] Hongzheng Chen, Niansong Zhang, Shaojie Xiang, Zhichen Zeng, *Mengjia Dai*, Zhiru Zhang,
+  "[https://arxiv.org/abs/2404.04815 Allo: A Programming Model for Composable Accelerator Design]",
+  in IEEE Geoscience and Remote Sensing Symposium (IGARSS), pages 2499-2502, IEEE, Quebec, Canada, 2014.
+
+
+== Selected Awards
+~~~
+{}{table}{noborder}
+Postgraduate Studentship           | CUHK  | 2024-2028  ||
+National Scholarship | USTC  | 2021 ||
+National Scholarship | USTC  | 2022 ||
+~~~
+
