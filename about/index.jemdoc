@@ -42,6 +42,22 @@ Prior to that, I received my Bachelor of Science degree from [https://physics.us
 - \[C1\] Hongzheng Chen, Niansong Zhang, Shaojie Xiang, Zhichen Zeng, *Mengjia Dai*, Zhiru Zhang,
   "[https://arxiv.org/abs/2404.04815 Allo: A Programming Model for Composable Accelerator Design]", Proceedings of the ACM on Programming Languages, 2024, 8(PLDI): 593-620.
 
+- \[J2\] Fangzhou Liu, Wuqian Tang, Zehua Pei, Ziyang Yu, Haisheng Zheng, Zhuolun He, *Mengjia Dai*, Tinghuan Chen, Bei Yu,
+  "[https://doi.org/10.1145/3779431 CB-EVO: Contextual Bandit Tuning with Evolutionary Search for Logic Synthesis]",
+  ACM Transactions on Design Automation of Electronic Systems (*TODAES*), vol. 31, No. 6, pp. 119:1-119:26, 2026.
+
+- \[C2\] *Mengjia Dai*, Ziyang Yu, Guojin Chen, Yuhao Ji, Bei Yu,
+  "Multi-Mask Parametric Source Mask Optimization",
+  IEEE/ACM International Conference on Computer-Aided Design (*ICCAD*), San Jose, Nov. 8-12, 2026.
+
+- \[C3\] *Mengjia Dai*, Hongduo Liu, Yuhao Ji, Xiaojing Su, Yibo Lin, Bei Yu,
+  "Soft-Constrained Triple Patterning Layout Decomposition",
+  IEEE International Conference on Computer Design (*ICCD*), Hong Kong, Nov. 16-18, 2026.
+
+- \[P1\] Shuo Ren, Libo Shen, Yaohui Han, *Mengjia Dai*, Peiyi Han, Rongliang Fu, Junying Huang, Bei Yu, Tsung-Yi Ho,
+  "[https://arxiv.org/abs/2607.09742 Chiplet3D: Performance- and Thermal-Aware Floorplanning for 3D Chiplet Design]",
+  arXiv preprint arXiv:2607.09742, 2026.
+
 
 == Selected Awards
 ~~~
